@@ -1,0 +1,20 @@
+* >Natural Source Header 000000
+* :Mode S
+* :CP
+* <Natural Source Header
+/** New Program HELLOE.
+/**
+/** :author ggu
+/* TODO Enter your code here
+DEFINE DATA LOCAL
+1 #NAME    (A20)
+1 #MESSAGE (A50)
+END-DEFINE
+
+INPUT 'Enter your name:' #NAME
+
+COMPRESS 'Hello ' #NAME ' Earthling !!' INTO #MESSAGE
+
+WRITE #MESSAGE
+
+END
